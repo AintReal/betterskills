@@ -63,3 +63,13 @@ Before:
 
 After:
 > «هلا عمر، اعتمدنا طلبك، والمبلغ يوصلك بكرة إن شاء الله.»
+
+## A line the page already says
+
+Before:
+> «0 ريال شهرياً. بلا اشتراك ولا رسوم تأسيس. تدفع عن كل عملية فقط.» (with the fee table right below it)
+
+After:
+> «0 ريال شهرياً. بلا اشتراك ولا رسوم تأسيس.»
+
+The fee table already shows that you pay per transaction. Saying it again in words adds length, not meaning.

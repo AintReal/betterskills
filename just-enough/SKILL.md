@@ -37,6 +37,7 @@ Length follows the reader's need, not the effort behind it.
 - A warm-up opener: "Great question", "Let me explain", the question restated.
 - A recap at the end, or an offer of more help.
 - One fact said twice in different words.
+- A line that repeats what a table, a number or a label right next to it already shows.
 - How it works, when they only asked what to do.
 - Every caveat you can think of. Keep the one that changes a decision.
 - The story of your process (what you checked, in what order) before the result.
